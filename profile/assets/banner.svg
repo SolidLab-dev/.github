@@ -1,0 +1,66 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#18181B" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="accentGlow" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0076DD" stop-opacity="0.16"/>
+      <stop offset="50%" stop-color="#093466" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0A0A0C" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="topLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0076DD" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#0076DD" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#27272A" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base Dark Canvas -->
+  <rect width="1200" height="320" rx="14" fill="#09090B"/>
+  <rect width="1200" height="320" rx="14" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="14" fill="url(#accentGlow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="13.5" stroke="#27272A"/>
+
+  <!-- Top Accent Line -->
+  <rect x="1" y="0" width="1198" height="2" rx="1" fill="url(#topLine)"/>
+
+  <!-- Left Logo Container -->
+  <rect x="64" y="76" width="168" height="168" rx="16" fill="#111114" stroke="#27272A"/>
+  <g transform="translate(48, 60) scale(0.5)">
+    <path d="M289.16 195.03L231.351 221.493L216.862 260.949L325 211.439V178.621L289.16 195.03Z" fill="#093466"/>
+    <path d="M289.16 194.97L218.699 162.713L236.558 138.069L325 178.563V211.379L289.16 194.97Z" fill="#0076DD"/>
+    <path d="M110.842 203.988L168.651 177.524L183.142 138.068L75 187.58V220.397L110.842 203.988Z" fill="#093466"/>
+    <path d="M110.842 204.048L181.304 236.305L163.444 260.949L75 220.457V187.638L110.842 204.048Z" fill="#0076DD"/>
+    <path d="M209.219 138H236.811L191.32 261.018H163.728L209.219 138Z" fill="#0076DD"/>
+  </g>
+
+  <!-- Status Eyebrow -->
+  <circle cx="278" cy="96" r="4" fill="#0076DD"/>
+  <text x="292" y="100" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.8">
+    SOLIDLAB SOFTWARE ENGINEERING STUDIO
+  </text>
+
+  <!-- Main Title -->
+  <text x="274" y="156" fill="#F4F4F5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="48" font-weight="700" letter-spacing="-1">
+    SolidLab
+  </text>
+  <text x="486" y="154" fill="#71717A" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="500">
+    솔리드랩
+  </text>
+
+  <!-- Slogan -->
+  <text x="274" y="198" fill="#E4E4E7" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="500">
+    Simpler Life with <tspan fill="#3898FF" font-weight="600">Solid Solutions.</tspan>
+  </text>
+
+  <!-- Divider -->
+  <line x1="274" y1="226" x2="1136" y2="226" stroke="#27272A" stroke-width="1"/>
+
+  <!-- Bottom Meta Strip -->
+  <text x="274" y="254" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
+    MOTTO: Commit Your Work   ·   FOCUS: On-Device AI / Automation / Developer Tools
+  </text>
+  <text x="1136" y="254" text-anchor="end" fill="#3898FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">
+    sldev.kr
+  </text>
+</svg>
