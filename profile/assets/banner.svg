@@ -58,9 +58,9 @@
 
   <!-- Bottom Meta Strip -->
   <text x="274" y="254" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">
-    MOTTO: Commit Your Work   ·   FOCUS: On-Device AI / Automation / Developer Tools
+    Commit Your Work (Proverbs 16:3)   ·   AI Products / Automation / Infra
   </text>
   <text x="1136" y="254" text-anchor="end" fill="#3898FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">
-    sldev.kr
+    solidlab.dev
   </text>
 </svg>

@@ -1,7 +1,7 @@
 blank_issues_enabled: true
 contact_links:
   - name: SolidLab Official Website
-    url: https://sldev.kr
+    url: https://solidlab.dev
     about: SolidLab 공식 웹사이트에서 프로젝트 정보 및 문의처(contacts@sldev.kr)를 확인하세요.
   - name: SolidLab GitHub Organization
     url: https://github.com/SolidLab-dev

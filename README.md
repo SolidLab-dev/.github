@@ -6,7 +6,7 @@
 
 **SolidLab (솔리드랩)** GitHub Organization의 공식 프로필 및 조직 공통 커뮤니티 헬스 파일 저장소입니다.
 
-[Organization Profile](https://github.com/SolidLab-dev) · [Official Website](https://sldev.kr) · [Contact](mailto:contacts@sldev.kr)
+[Organization Profile](https://github.com/SolidLab-dev) · [Official Website](https://solidlab.dev) · [Contact](mailto:contacts@sldev.kr)
 
 </div>
 
@@ -39,4 +39,4 @@
 > **"Simpler Life with Solid Solutions."**
 
 SolidLab은 일상의 비효율과 반복적인 문제를 단단한 소프트웨어로 풀어내는 독립 엔지니어링 스튜디오입니다.
-자세한 소개와 프로젝트 목록은 [GitHub Organization 프로필](./profile/README.md) 또는 [sldev.kr](https://sldev.kr)에서 확인하실 수 있습니다.
+자세한 소개와 프로젝트 목록은 [GitHub Organization 프로필](./profile/README.md) 또는 [solidlab.dev](https://solidlab.dev)에서 확인하실 수 있습니다.

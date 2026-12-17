@@ -18,4 +18,4 @@
 
 ## Contact
 
-협업이나 별도 문의 사항이 있으시면 [contacts@sldev.kr](mailto:contacts@sldev.kr) 또는 [sldev.kr](https://sldev.kr)을 통해 연락해 주세요.
+협업이나 별도 문의 사항이 있으시면 [contacts@sldev.kr](mailto:contacts@sldev.kr) 또는 [solidlab.dev](https://solidlab.dev)를 통해 연락해 주세요.
